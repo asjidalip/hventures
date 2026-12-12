@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trade Inquiry — H Ventures &amp; Impex</title>
+<meta name="description" content="Send an export trade inquiry to H Ventures &amp; Impex.">
+<link rel="icon" href="images/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+<header class="site-head">
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="images/logo.jpeg" alt="H Ventures &amp; Impex official logo"><span><b>H Ventures &amp; Impex</b><small>Pakistan Agricultural Exports</small></span></a>
+    <nav class="nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="about-us.html">About Us</a><a href="our-products.html">Our Products</a><a href="contact-us.html">Contact Us</a></nav>
+    <a class="btn btn-gold head-cta" href="trade-inquiry.html">Trade Inquiry <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    <button id="mobile-menu-open" class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+  <div id="mobile-nav-drawer" class="drawer"><nav aria-label="Mobile navigation" style="display:grid"><a href="index.html">Home</a><a href="about-us.html">About Us</a><a href="our-products.html">Our Products</a><a href="contact-us.html">Contact Us</a><a class="btn btn-gold" href="trade-inquiry.html">Trade Inquiry</a></nav></div>
+</header>
+<main>
+<section class="hero sub"><img class="bg" src="images/roots.jpg" alt="">
+  <div class="wrap"><div class="hero-main"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span>/</span><span>Trade Inquiry</span></nav><p class="kicker">International Buyer Sourcing</p><h1>Request an export trade inquiry.</h1><p class="lead">Share your commodity interest, estimated quantity, packaging preferences, and destination port. Our team will respond directly to discuss specifications and next steps.</p></div></div></section><section class="sec"><div class="wrap split top wide"><div style="display:grid;gap:24px">
+<div class="panel"><h2 style="font-size:1.6rem">How Inquiries Work</h2><p class="lead" style="font-size:1rem">We begin every export relationship with a clear conversation about your product requirements, grading expectations, packing format, and destination market.</p>
+<div style="display:grid;gap:10px;border-top:1px solid var(--line);padding-top:18px"><b style="color:var(--forest)">Direct Contact</b><a class="contact-line" href="mailto:hamza@hvimpex.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>hamza@hvimpex.com</a><a class="contact-line" href="tel:+923022293447"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Hamza: +92 302 2293447</a><a class="contact-line" href="tel:+923003727080"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Muhammad Yaseen: +92 300 3727080</a></div></div>
+<div class="panel"><h3>Available Commodities</h3><p><b>Vegetables:</b> Potatoes, Onions, Peas, Green Chillies, Red Chillies</p><p><b>Grains:</b> Rice, Wheat, Maize (Corn)</p><p><b>Fruits:</b> Mangoes, Oranges</p></div></div>
+<div class="form-card"><h2 style="font-size:1.7rem">Buyer Inquiry Form</h2><p class="small" style="margin-top:8px">Fields marked * are required. Submitting opens your email client pre-addressed to hamza@hvimpex.com so no inquiry is silently lost.</p>
+<form id="trade-inquiry-form" data-mail data-prefix="Trade Inquiry" novalidate>
+<label class="f">Full Name *<input type="text" name="fullName" data-label="Full Name" required placeholder="Enter your full name"></label><label class="f">Email Address *<input type="email" name="email" data-label="Email Address" required placeholder="buyer@company.com"></label><label class="f">Company / Organization<input type="text" name="company" data-label="Company / Organization" placeholder="Your company name"></label><label class="f">Phone / WhatsApp<input type="tel" name="phone" data-label="Phone / WhatsApp" placeholder="+92 ... or international number"></label>
+<label class="f">Product Interest *<select name="productInterest" data-label="Product Interest" required id=trade-product-select><option value="">Select a commodity</option><option value="Potatoes">Potatoes (Vegetables)</option><option value="Onions">Onions (Vegetables)</option><option value="Peas">Peas (Vegetables)</option><option value="Green Chillies">Green Chillies (Vegetables)</option><option value="Red Chillies">Red Chillies (Vegetables)</option><option value="Rice">Rice (Grains)</option><option value="Wheat">Wheat (Grains)</option><option value="Maize (Corn)">Maize (Corn) (Grains)</option><option value="Mangoes">Mangoes (Fruits)</option><option value="Oranges">Oranges (Fruits)</option><option value="Multiple Products">Multiple Products</option><option value="General Inquiry">General Inquiry</option></select></label><label class="f">Estimated Quantity<input type="text" name="quantity" data-label="Estimated Quantity" placeholder="e.g. 20 MT / 1x40ft container"></label><label class="f full">Destination Country / Port<input type="text" name="destination" data-label="Destination Country / Port" placeholder="e.g. UAE / Port of Jebel Ali"></label>
+<label class="f full">Detailed Requirements *<textarea name="requirements" rows="5" required placeholder="Describe preferred variety, grading, packaging format, and target shipment window"></textarea></label><div class="full" style="display:grid;gap:14px;justify-items:start"><div class="note" hidden role="status" aria-live="polite"></div><button class="btn btn-green" type="submit">Submit Inquiry <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></button></div></form></div></div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <div class="foot-grid">
+    <div><a class="brand" href="index.html"><img src="images/logo.jpeg" alt="H Ventures &amp; Impex logo"><span><b>H Ventures &amp; Impex</b><small>Quality Produce • Global Reach</small></span></a>
+      <p>From Pakistan's fertile lands to global opportunities. Connecting agricultural produce with the world.</p></div>
+    <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="about-us.html">About Us</a><a href="our-products.html">Our Products</a><a href="contact-us.html">Contact Us</a></div>
+    <div><h4>Our Commodities</h4><a href="our-products.html#vegetables">Fresh Vegetables</a><a href="our-products.html#grains">Quality Grains</a><a href="our-products.html#fruits">Fresh Fruits</a></div>
+    <div><h4>Ready to Connect?</h4><p style="margin:0 0 16px;font:600 1.15rem var(--serif);color:#fff">Let's talk agriculture.</p><a class="btn btn-line" href="trade-inquiry.html" style="color:#fff">Start a conversation</a></div>
+  </div>
+  <div class="legal"><span>© 2026 H Ventures &amp; Impex. All rights reserved.</span><span>Rooted in Pakistan. Connected to the world.</span></div>
+</div></footer>
+<script src="main.js"></script>
+</body></html>
